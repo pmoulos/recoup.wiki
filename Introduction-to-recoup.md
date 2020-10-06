@@ -178,8 +178,8 @@ like experiments (signals over continuous genomic regions) or from RNA-Seq
 experiments (signals over non-continuous genomic regions). More details 
 regarding each type can be found in:
 
-* The ChIP-Seq coverage profile vignette [here](Contiunous-regions-profiles)
-* The RNA-Seq coverage profile vignette [here](Non-continuous-region-profiles)
+* The ChIP-Seq coverage profile vignette [here](B_recoup_chipseq.html)
+* The RNA-Seq coverage profile vignette [here](C_recoup_rnaseq.html)
 
 ## Important notes
 
